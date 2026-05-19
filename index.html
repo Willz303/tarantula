@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Tarantula | Web Development That Crawls & Captivates</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <canvas id="web-canvas"></canvas>
+    <div class="cursor-trail" id="cursorTrail"></div>
+
+    <nav>
+        <div class="logo">🕷️ TARANTULA</div>
+        <div class="nav-links">
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="spider-icon">🕷️</div>
+            <h1 class="animate-creep">Web Development <span class="gradient">That Crawls</span></h1>
+            <p class="animate-creep delay-1">Animations · Interactions · 3D Web Experiences</p>
+            <div class="hero-badge animate-creep delay-2">8 Legs of Performance · 8 Eyes for Detail</div>
+        </section>
+
+        <section id="skills">
+            <h2 class="section-title web-line">🕸️ Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-card web-card">
+                    <div class="skill-icon">⚡</div>
+                    <h3>GSAP & ScrollTrigger</h3>
+                    <p>Cinematic scroll animations & timeline controls</p>
+                </div>
+                <div class="skill-card web-card">
+                    <div class="skill-icon">🕷️</div>
+                    <h3>Three.js / WebGL</h3>
+                    <p>3D spiders, webs, and immersive environments</p>
+                </div>
+                <div class="skill-card web-card">
+                    <div class="skill-icon">🎨</div>
+                    <h3>Canvas & Particles</h3>
+                    <p>Custom particle webs & interactive trails</p>
+                </div>
+                <div class="skill-card web-card">
+                    <div class="skill-icon">📱</div>
+                    <h3>Mobile-First Animation</h3>
+                    <p>Butter-smooth on every device & screen size</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2 class="section-title web-line">🕸️ Featured Projects</h2>
+            <div class="projects-container">
+                <div class="project-item web-card">
+                    <div class="project-number">01</div>
+                    <h3>3D Spider Configurator</h3>
+                    <p>Interactive WebGL spider with leg animations & color variants</p>
+                    <div class="project-tags">Three.js · WebGL · Custom Shaders</div>
+                </div>
+                <div class="project-item web-card">
+                    <div class="project-number">02</div>
+                    <h3>Web Crawler Experience</h3>
+                    <p>Scroll-driven narrative that follows a spider building its web</p>
+                    <div class="project-tags">GSAP · ScrollTrigger · Canvas</div>
+                </div>
+                <div class="project-item web-card">
+                    <div class="project-number">03</div>
+                    <h3>Interactive Silk Weaver</h3>
+                    <p>Draw your own web with mouse movements & physics</p>
+                    <div class="project-tags">Canvas API · Physics · Custom Cursor</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2 class="section-title web-line">🕸️ Let's Weave Something</h2>
+            <div class="contact-box web-card">
+                <p>Ready to build a site that captures attention like a spider's web?</p>
+                <div class="contact-links">
+                    <a href="https://github.com/willz303" target="_blank">GitHub · willz303</a>
+                    <div class="copy-email" id="copyEmailBtn">
+                        📧 williamnabulele1@gmail.com <span class="copy-tooltip">Click to copy</span>
+                    </div>
+                </div>
+                <div id="copyToast" class="toast-message">✅ Email copied to clipboard!</div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>🕷️ Tarantula Dev · 8-Legged Performance · 2026</p>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
